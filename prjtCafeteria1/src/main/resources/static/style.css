@@ -1,0 +1,72 @@
+body {
+    background-color: var(--lukes-cream);
+    color: var(--lukes-brown);
+    font-family: 'Georgia', serif; 
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: var(--lukes-yellow);
+    border-bottom: 8px solid var(--lukes-red);
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    color: var(--lukes-red);
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    margin: 0;
+   
+    font-family: 'Impact', sans-serif; 
+}
+
+
+.btn-luke {
+    background-color: var(--lukes-red);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: transform 0.2s;
+}
+
+.btn-luke:hover {
+    background-color: var(--lukes-brown);
+    transform: scale(1.05);
+}
+
+
+.menu-card {
+    background-color: white;
+    border: 2px solid var(--lukes-brown);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 1rem;
+    box-shadow: 5px 5px 0px var(--lukes-yellow);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background-color: var(--lukes-brown);
+    color: var(--lukes-yellow);
+    padding: 12px;
+}
+
+td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
